@@ -1,0 +1,44 @@
+[
+  {
+    "id": "reddit-ml",
+    "name": "Reddit r/MachineLearning",
+    "waf": "Strict IP Block",
+    "url": "https://www.reddit.com/r/MachineLearning/",
+    "expectedAny": ["machinelearning", "paper", "discussion", "model", "llm"]
+  },
+  {
+    "id": "zillow-sf",
+    "name": "Zillow San Francisco Homes",
+    "waf": "PerimeterX",
+    "url": "https://www.zillow.com/homes/San-Francisco,-CA_rb/",
+    "expectedAny": ["san francisco", "sqft", "bd", "ba", "for sale"]
+  },
+  {
+    "id": "walmart-laptops",
+    "name": "Walmart Laptops Category",
+    "waf": "PerimeterX",
+    "url": "https://www.walmart.com/browse/electronics/laptops/3944_3951_1089430",
+    "expectedAny": ["laptop", "ram", "ssd", "windows", "intel"]
+  },
+  {
+    "id": "amazon-macbook",
+    "name": "Amazon US MacBook Product",
+    "waf": "AWS WAF",
+    "url": "https://www.amazon.com/dp/B0BSHF7WHW",
+    "expectedAny": ["apple", "macbook", "amazon", "customer reviews", "in stock"]
+  },
+  {
+    "id": "bestbuy-computers",
+    "name": "BestBuy Computers Category",
+    "waf": "Akamai",
+    "url": "https://www.bestbuy.com/site/electronics/computers-pcs/abcat0500000.c?id=abcat0500000",
+    "expectedAny": ["laptops", "desktops", "tablets", "computers", "best buy"]
+  },
+  {
+    "id": "ikea-billy",
+    "name": "IKEA Billy Bookcase",
+    "waf": "Akamai",
+    "url": "https://www.ikea.com/us/en/p/billy-bookcase-white-00263850/",
+    "expectedAny": ["billy", "bookcase", "shelf", "particleboard"]
+  }
+]

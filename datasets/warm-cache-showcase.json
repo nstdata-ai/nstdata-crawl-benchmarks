@@ -1,0 +1,66 @@
+{
+  "source": "firecrawl/scrape-content-dataset-v1",
+  "curatedCount": 6,
+  "items": [
+    {
+      "id": "hf-219",
+      "sourceId": 219,
+      "domain": "navigators.org",
+      "url": "https://www.navigators.org/blog/sometimes-campus-ministries-it-takes-a-network/",
+      "truthText": "Sometimes Campus Ministries Takes a Network\r\nGo HomeBlogSharing Your FaithSometimes Campus Ministries Takes a Network\r\nThe apostle Paul talked about how he planted a seed, and how his fellow disciple, Apollos, watered that seed, but how it was God who made things grow. Recently at Michigan State University, we had a taste of what that’s like.\r\n\r\nThere was a young man named Troy* who I’d seen around campus. I thought his heart was hardened toward Jesus, so I was surprised to see him at our Navigator Christmas party.\r\n\r\nTroy grew up in the church and was familiar with the Bible, but he was rejecting God and living his own way. Almost two years ago, however, he met Alyssa, a student involved in our ministry. Troy couldn’t help but notice her transformed life, her unconditional love, and her passion for God. Alyssa had even shared the Gospel with Troy and some others while they were watching a show about demons.",
+      "lieText": "©2025 The Navigators. All Rights Reserved.\r\nTax ID: #84-6007896 | A 501(c)(3) organization",
+      "probeStatus": 200,
+      "rawHtmlBytes": 232266
+    },
+    {
+      "id": "hf-72",
+      "sourceId": 72,
+      "domain": "aptible.com",
+      "url": "https://www.aptible.com/changelog/introducing-self-service-environment-creation",
+      "truthText": "Introducing Self-Service Environment Creation\r\nWe’re proud to announce that Environment creation on Enclave is now fully self-service. You can access this menu by clicking “Create Environment” from the sidebar:\r\n\r\n\r\n\r\nAs an Enclave user, this has two main implications for you:\r\n\r\n\r\n\r\nWhen creating a new Shared-Tenancy Environment, you can now pick from a selection of eligible Shared-Tenancy Stacks. For example, you can now deploy in us-west-1 (N. California) or eu-central-1 (Frankfurt).\r\n\r\nWhen creating a new Dedicated-Tenancy Environment, you no longer need to wait for us to activate your Environment after creating it. Instead, your Environment automatically activates, and you can start using it right away.\r\n\r\n\r\n\r\nAs part of this change, we’ve also upgraded the Dashboard sidebar to show you not only your Environments, but also the Stacks they’re deployed on, which gives you greater visibility into how your Enclave resources are organized.\r\n\r\n\r\n\r\nThis change is a good opportunity for a quick review of how Stacks and Environments relate. Here’s what you need to know:",
+      "lieText": "Homepage\r\n\r\nPRODUCT\r\n\r\nPRICING\r\n\r\nCUSTOMERS\r\n\r\nAPTIBLE SECURED\r\n\r\nResources\r\n\r\nDOCS\r\n\r\nBLOG\r\n\r\nCHANGELOG\r\n\r\nROADMAP\r\n\r\nCONTACT ",
+      "probeStatus": 200,
+      "rawHtmlBytes": 296813
+    },
+    {
+      "id": "hf-212",
+      "sourceId": 212,
+      "domain": "yicai.com",
+      "url": "https://www.yicai.com/news/102491394.html",
+      "truthText": "优刻得四季度亏损加剧、上市后累计亏近20亿，持续优化人员还能减亏多少?\r\n第一财经02-28 10:22听新闻\r\n\r\n作者：魏中原    责编：陈天翔\r\n\r\n上一篇 下一篇\r\n分享到：\r\n2021年以来优刻得的员工总数不断减少，wind数据显示，2021年-2023年分别为1245名、890名、867名。\r\nA股进入财报季，估值大幅拔升的热门科技股也面临业绩证伪。\r\n\r\n2月27日晚间，第三方云计算服务商优刻得（688158.SH）发布2024年度业绩快报，报告期内公司营收净利双双下滑、净利润续亏，实现营业收入15.06亿元，同比减少0.63%；归母净利润亏损约2.37亿元，扣非后归母净利润亏损2.44亿元，亏损幅度较上年同期有所收窄。单季度看，去年前三季度优刻得归母净利亏损1.65亿元，根据全年亏损计算，第四季度亏损约7200万元，为年内单季度亏损之最。\r\n\r\n持续进行人员优化和控制费用支出，是优刻得在2024年收入规模减少的情况下，实现综合毛利率从上年同期11.11%回升至20.74%的原因之一，公司称：“持续进行人员优化，节约开支，提升人效。”另外，报告期内，优刻得的销售费用、管理费用和研发费用较上年同期减少2583.13万元，降低了亏损规模。\r\n\r\n第一财经记者注意到，2021年以来优刻得的员工总数不断减少，wind数据显示，2021年-2023年分别为1245名、890名、867名。\r\n\r\n此外，优刻得表示，2024年公司在AIGC领域的持续投入，使得智算产品收入快速增长；同时，边缘云等低毛利率业务占比减少，收入结构得到优化。此外，伴随两个自建数据中心分阶段投产，高毛利的机柜托管业务增加，公有云和混合云的成本得到优化，盈利能力得以提升。",
+      "lieText": "广告联系法律声明关于我们上海市市场监督管理局国家网信办举报中心上海互联网举报中心友情链接",
+      "probeStatus": 200,
+      "rawHtmlBytes": 19910
+    },
+    {
+      "id": "hf-195",
+      "sourceId": 195,
+      "domain": "hsbc.com",
+      "url": "https://www.hsbc.com/careers/life-at-hsbc/meet-our-people/james-law",
+      "truthText": "James Law\r\nPremier Relationship Manager\r\n\r\nJoined in 2022\r\n\r\nHong Kong\r\nIlove talking to people and learning more about the investment market. This makes my role as a Relationship Manager incredibly fulfilling that it doesn’t feel like work to me.\r\n\r\nAt HSBC, we prioritise building strong relationships with our customers, which suits my skill-set – and it also leads to better outcomes. When I joined Hong Kong’s Sheung Shui branch, I was entrusted with a portfolio of clients from the Greater Bay Area of mainland China, as well as new walk-in customers. For the most part, they run businesses in mainland China and Hong Kong. Many have young children and I help set up funds or open bank accounts for them.",
+      "lieText": "Terms and conditions\r\n \r\nPrivacy notice\r\n \r\nCookie notice\r\n \r\nWebsite accessibility\r\n \r\nOnline security\r\n \r\nSitemap\r\n \r\nStopping modern slavery",
+      "probeStatus": 200,
+      "rawHtmlBytes": 149835
+    },
+    {
+      "id": "hf-202",
+      "sourceId": 202,
+      "domain": "una.edu",
+      "url": "https://www.una.edu/history/faculty-pages/dr.-sarah-franklin.html",
+      "truthText": "Dr. Sarah Franklin\r\nSarah Franklin\r\nProfessor of History\r\nOffice: 103 Willingham Hall\r\nEmail: sfranklin@una.edu\r\nPhone: 256.765.5774\r\n\r\nProfile\r\nSarah Franklin is a Professor of History, specializing in Latin America, slavery, and gender.  She received her B.A. from Auburn University and her Ph.D. from Florida State University. She is the author of Women and Slavery in Nineteenth-Century Colonial Cuba (Rochester, NY: University of Rochester Press, 2012).  She has been a member of the faculty at UNA since 2010.\r\n\r\nEducation\r\nPh.D., History, Florida State University (2006)\r\nM.A., History, Florida State University (2003)\r\nB.A., History, magna cum laude, Auburn University (1999)\r\n\r\nRecent Courses Taught\r\nON CAMPUS:\r\nHI 201/202                            U.S. History to/since 1877\r\nHI 346                                   Latin American Colonial History\r\nHI 347                                   Latin American History since 1824\r\nHI 438/538                            Caribbean History\r\nHI 462/562                            History of Mexico\r\n\r\nONLINE:\r\nHI 201                                   U.S. History to/from 1877 (both Quality Matters Certified)\r\nHI 346                                   Latin American Colonial History\r\nHI 347                                   Latin American History since 1824\r\nHI 438/538                            Caribbean History\r\nHI 462/562                            History of Mexico",
+      "lieText": "BI Stadium\r\nLion Alert\r\nMap/Directions\r\nMission Statement\r\nBookstore",
+      "probeStatus": 200,
+      "rawHtmlBytes": 56645
+    },
+    {
+      "id": "hf-2",
+      "sourceId": 2,
+      "domain": "raspberrypi.com",
+      "url": "https://www.raspberrypi.com/news/new-extended-temperature-range-for-compute-module-4/",
+      "truthText": "New extended temperature range for Compute Module 4\r\n\r\n3rd Mar 2025\r\nEben Upton\r\n12 comments\r\nWhile the Raspberry Pi project has its origins in education, the majority of Raspberry Pi computers we make today are destined for industrial and embedded applications. To address these applications, our products need to perform flawlessly in harsh environments – subject to extremes of temperature or pressure, or running unattended for years on end in remote or inaccessible locations.\r\n\r\nRaspberry Pi Compute Module 4 has been used successfully by thousands of embedded customers in a wide variety of challenging environments. But there are geographical locations where outdoor winter temperatures fall below the -20°C minimum operating temperature specified for Compute Module 4, and certain indoor applications also require correct operation at very low temperatures.\r\n\r\nTo support our customers in designing products for these demanding conditions, today we are announcing several new Compute Module 4 variants, with an extended operating temperature range of -40°C to +85°C. These variants integrate extended-temperature-range SDRAM and eMMC parts from our partner Samsung; all other components on the board are already qualified to the broader temperature range.",
+      "lieText": "For industry\r\nFor home\r\nHardware\r\nSoftware\r\nDocumentation\r\nNews\r\nForums\r\nFoundation\r\nContact",
+      "probeStatus": 200,
+      "rawHtmlBytes": 127308
+    }
+  ]
+}

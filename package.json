@@ -1,0 +1,19 @@
+{
+  "name": "@nstdata-ai/crawl-benchmarks",
+  "version": "1.0.0",
+  "description": "Reproducible Cloud Remote MCP benchmarks for Nstdata Crawl: AI-ready Markdown cleanliness, tiktoken token efficiency, nested technical documentation crawling, Crawl Proxy, and warm-cache latency.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "bench:markdown": "node scripts/01-clean-markdown-and-tokens.mjs",
+    "bench:site-crawl": "node scripts/02-nested-docs-site-crawl.mjs",
+    "bench:proxy": "node scripts/03-crawl-proxy-speed-and-reddit.mjs",
+    "bench:cache": "node scripts/04-warm-cache-ttfr.mjs"
+  },
+  "dependencies": {
+    "tiktoken": "1.0.22"
+  }
+}

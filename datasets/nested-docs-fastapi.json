@@ -1,0 +1,58 @@
+{
+  "description": "FastAPI multi-level nested documentation modules verified against official sitemap.xml",
+  "sites": [
+    {
+      "id": "fastapi-security",
+      "name": "FastAPI Security 安全认证专题（完整 5 页嵌套子树）",
+      "seedUrl": "https://fastapi.tiangolo.com/tutorial/security/",
+      "sitemapUrl": "https://fastapi.tiangolo.com/sitemap.xml",
+      "maxDepth": 3,
+      "nstdataIncludeUrls": [
+        "/tutorial/security/"
+      ],
+      "firecrawlIncludePaths": [
+        "^/tutorial/security/.*"
+      ],
+      "expectedUrls": [
+        "https://fastapi.tiangolo.com/tutorial/security/",
+        "https://fastapi.tiangolo.com/tutorial/security/first-steps/",
+        "https://fastapi.tiangolo.com/tutorial/security/get-current-user/",
+        "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/",
+        "https://fastapi.tiangolo.com/tutorial/security/simple-oauth2/"
+      ],
+      "features": [
+        "三级嵌套目录",
+        "OAuth2/JWT 完整代码块",
+        "嵌套步骤说明",
+        "完整子树 ≤10 页适配云端 MCP 限额"
+      ]
+    },
+    {
+      "id": "fastapi-dependencies",
+      "name": "FastAPI Dependencies 依赖注入专题（完整嵌套子树）",
+      "seedUrl": "https://fastapi.tiangolo.com/tutorial/dependencies/",
+      "sitemapUrl": "https://fastapi.tiangolo.com/sitemap.xml",
+      "maxDepth": 3,
+      "nstdataIncludeUrls": [
+        "/tutorial/dependencies/"
+      ],
+      "firecrawlIncludePaths": [
+        "^/tutorial/dependencies/.*"
+      ],
+      "expectedUrls": [
+        "https://fastapi.tiangolo.com/tutorial/dependencies/",
+        "https://fastapi.tiangolo.com/tutorial/dependencies/classes-as-dependencies/",
+        "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-in-path-operation-decorators/",
+        "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/",
+        "https://fastapi.tiangolo.com/tutorial/dependencies/global-dependencies/",
+        "https://fastapi.tiangolo.com/tutorial/dependencies/sub-dependencies/"
+      ],
+      "features": [
+        "三级嵌套目录",
+        "Python 异步依赖注入代码块",
+        "多层参数结构",
+        "完整子树 ≤10 页适配云端 MCP 限额"
+      ]
+    }
+  ]
+}

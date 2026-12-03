@@ -1,0 +1,15 @@
+# Environment & secrets (NEVER commit!)
+.env
+.env.*
+!.env.example
+
+# Dependencies & runtime outputs
+node_modules/
+runs/
+*.log
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

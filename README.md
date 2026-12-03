@@ -4,7 +4,7 @@
 >
 > **[中文文档 (README_zh.md)](./README_zh.md)** · **[完整中文专项评测报告](./report/BENCHMARK-REPORT-ZH.md)**
 
-![Nstdata Crawl Cloud MCP Benchmark Hero](./report/charts/01-hero-kpi-poster.png)
+![Nstdata Crawl Cloud MCP Benchmark Hero](./report/charts-en/01-hero-kpi-poster.png)
 
 ---
 
@@ -41,19 +41,25 @@ This repository provides a **focused, reproducible Cloud Remote MCP evaluation**
 ## Visual Highlights
 
 ### 1. Token Compression & Context Density (`tiktoken cl100k_base`, Same 58 Pages)
-![Token Savings Chart](./report/charts/02-token-savings-chart.png)
+![Token Savings Chart](./report/charts-en/02-token-savings-chart.png)
 
 ### 2. True AI End-to-End Cost (Official Live Pricing + Downstream LLM Tokens)
-![AI End-to-End TCO Chart](./report/charts/03-ai-tco-stacked-cost.png)
+![AI End-to-End TCO Chart](./report/charts-en/03-ai-tco-stacked-cost.png)
 
-### 3. Multi-Level Nested Technical Docs Crawl (FastAPI Official Sitemap Verification)
-![Nested Site Crawl Chart](./report/charts/05-nested-site-crawl-chart.png)
+### 3. 6-Dimension Capability Radar & Quality Breakdown
+![6-Dimension Radar Chart](./report/charts-en/04-cleanliness-and-codeblocks.png)
 
-### 4. Real-World Before & After Markdown Output (HSBC & California State Bar)
-![HSBC and CalBar Output Comparison](./report/charts/06-before-after-hsbc-calbar.png)
+### 4. Multi-Level Nested Technical Docs Crawl (FastAPI Official Sitemap Verification)
+![Nested Site Crawl Chart](./report/charts-en/05-nested-site-crawl-chart.png)
 
-### 5. One-Line Crawl Proxy Showcase (Zillow, Amazon, Walmart, BestBuy, IKEA & Reddit)
-![Crawl Proxy Highlights](./report/charts/09-proxy-antibot-highlights.png)
+### 5. Real-World Before & After Markdown Output (HSBC & California State Bar)
+![HSBC and CalBar Output Comparison](./report/charts-en/06-before-after-hsbc-calbar.png)
+
+### 6. Cross-Industry Cleanliness & F1 Heatmap (18 Sites Across 7 Industries)
+![Cross-Industry Heatmap](./report/charts-en/07-cross-industry-heatmap.png)
+
+### 7. One-Line Crawl Proxy Showcase (Zillow, Amazon, Walmart, BestBuy, IKEA & Reddit)
+![Crawl Proxy Highlights](./report/charts-en/09-proxy-antibot-highlights.png)
 
 ---
 
@@ -127,7 +133,8 @@ Need residential exit routing on protected sites? Pass one option:
 │   └── warm-cache-showcase.json       # 6 representative sites for cold vs. warm cache & TTFR
 ├── report/
 │   ├── BENCHMARK-REPORT-ZH.md         # Full audited Chinese benchmark report with formulas & cost breakdown
-│   └── charts/                        # 8 publication-grade 2x Retina benchmark visuals
+│   ├── charts-en/                     # 8 English 2x Retina benchmark visuals (used in README.md)
+│   └── charts/                        # 8 Chinese 2x Retina benchmark visuals (used in README_zh.md)
 ├── scripts/
 │   ├── 01-clean-markdown-and-tokens.mjs
 │   ├── 02-nested-docs-site-crawl.mjs
